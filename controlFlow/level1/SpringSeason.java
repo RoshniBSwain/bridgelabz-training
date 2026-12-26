@@ -1,4 +1,3 @@
-package com.capgemini.training.controlflow.level1;
 import java.util.Scanner;
 
 public class SpringSeason {
